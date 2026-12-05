@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insights &amp; Analytics — Smart Laptop Dashboard</title>
+<meta name="description" content="Smart Laptop: Insights &amp; Analytics Dashboard — Visualize laptop brand performance, price distribution, and hardware specs from 5000+ laptops.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="analytics.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+
+<div id="pageTransition" class="page-transition"></div>
+
+<div class="bg-image-layer"></div>
+<div class="bg-overlay-layer"></div>
+
+<canvas id="bgCanvas"></canvas>
+
+<div id="colorGlow"></div>
+
+<div class="data-streams-container" id="dataStreams">
+<div class="stream stream-1"></div>
+<div class="stream stream-2"></div>
+<div class="stream stream-3"></div>
+<div class="stream stream-4"></div>
+<div class="stream stream-5"></div>
+<div class="network-node node-1"></div>
+<div class="network-node node-2"></div>
+<div class="network-node node-3"></div>
+<div class="network-node node-4"></div>
+<div class="network-line line-1"></div>
+<div class="network-line line-2"></div>
+<div class="network-line line-3"></div>
+</div>
+
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+<div class="nav-inner">
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html" class="nav-link" id="navHome">Home</a></li>
+<li><a href="secodpage.html" class="nav-link" id="navAbout">Price Search</a></li>
+<li><a href="analytics.html" class="nav-link active" id="navAnalytics">Analytics</a></li>
+</ul>
+</div>
+<div class="nav-mobile-menu" id="navMobileMenu">
+<a href="index.html" class="nav-mobile-link">Home</a>
+<a href="secodpage.html" class="nav-mobile-link">Price Search</a>
+<a href="analytics.html" class="nav-mobile-link">Analytics</a>
+</div>
+</nav>
+
+<div class="app-wrapper">
+
+<header class="analytics-hero" id="analyticsHero">
+<div class="logo-badge">
+<svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M3 3v18h18" />
+<path d="M18 17V9" />
+<path d="M13 17V5" />
+<path d="M8 17v-3" />
+</svg>
+<span class="logo-text">Smart Laptop<span class="logo-accent"> &amp; Analytics</span></span>
+</div>
+
+<div class="hero-copy">
+<h1 class="hero-title">Smart Laptop Insights &amp; Analytics</h1>
+<p class="hero-subtitle">Explore brand performance, price trends &amp; hardware specs — powered by data from 5,000+ laptops</p>
+</div>
+
+<div class="analytics-filter-wrapper" id="filterWrapper">
+<div class="filter-row">
+<div class="filter-group">
+<label class="filter-label" for="brandSelect">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+</svg>
+Brand
+</label>
+<select id="brandSelect" class="analytics-select">
+<option value="all">All Brands</option>
+</select>
+</div>
+<div class="filter-group">
+<label class="filter-label" for="categorySelect">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+<rect x="3" y="3" width="7" height="7" />
+<rect x="14" y="3" width="7" height="7" />
+<rect x="14" y="14" width="7" height="7" />
+<rect x="3" y="14" width="7" height="7" />
+</svg>
+Category
+</label>
+<select id="categorySelect" class="analytics-select">
+<option value="all">All Categories</option>
+<option value="gaming">🎮 Gaming</option>
+<option value="business">💼 Business / Professional</option>
+<option value="ultrabook">✈️ Ultrabook / Slim</option>
+<option value="budget">💲 Budget (&lt; 30k)</option>
+<option value="premium">👑 Premium (&gt; 100k)</option>
+</select>
+</div>
+</div>
+<div class="filter-status" id="filterStatus">
+<span class="status-dot"></span>
+<span id="filterStatusText">Select a brand or category to begin analysis</span>
+</div>
+</div>
+</header>
+
+<section class="hero-image-section" id="heroImageSection" style="display:none;">
+<div class="hero-image-card">
+<img id="heroImage" src="" alt="Laptop category" class="hero-img" />
+<div class="hero-image-overlay"></div>
+<div class="hero-image-label" id="heroImageLabel">Gaming Laptops</div>
+</div>
+</section>
+
+<section class="kpi-row" id="kpiRow" style="display:none;">
+<div class="kpi-card kpi-animate" id="kpiTotal">
+<div class="kpi-icon">📦</div>
+<div class="kpi-content">
+<div class="kpi-label">Total Models</div>
+<div class="kpi-value" id="kpiTotalValue">—</div>
+<div class="kpi-sub">in selected filter</div>
+</div>
+</div>
+<div class="kpi-card kpi-animate" id="kpiAvg">
+<div class="kpi-icon">⚡</div>
+<div class="kpi-content">
+<div class="kpi-label">Avg Price</div>
+<div class="kpi-value kpi-accent" id="kpiAvgValue">—</div>
+<div class="kpi-sub">EGP</div>
+</div>
+</div>
+<div class="kpi-card kpi-animate" id="kpiMin">
+<div class="kpi-icon">📉</div>
+<div class="kpi-content">
+<div class="kpi-label">Min Price</div>
+<div class="kpi-value" id="kpiMinValue">—</div>
+<div class="kpi-sub">cheapest option</div>
+</div>
+</div>
+<div class="kpi-card kpi-animate" id="kpiMax">
+<div class="kpi-icon">📈</div>
+<div class="kpi-content">
+<div class="kpi-label">Max Price</div>
+<div class="kpi-value kpi-accent" id="kpiMaxValue">—</div>
+<div class="kpi-sub">premium tier</div>
+</div>
+</div>
+</section>
+
+<section class="charts-grid" id="chartsGrid" style="display:none;">
+<div class="chart-card chart-animate">
+<div class="chart-header">
+<h3 class="chart-title">📊 Price Distribution</h3>
+<p class="chart-subtitle">Number of models by price bracket (EGP)</p>
+</div>
+<div class="chart-body">
+<canvas id="priceChart"></canvas>
+</div>
+</div>
+<div class="chart-card chart-animate">
+<div class="chart-header">
+<h3 class="chart-title">🧠 RAM Configurations</h3>
+<p class="chart-subtitle">Frequency of RAM sizes in selected data</p>
+</div>
+<div class="chart-body">
+<canvas id="ramChart"></canvas>
+</div>
+</div>
+<div class="chart-card chart-animate">
+<div class="chart-header">
+<h3 class="chart-title">🏷️ Brand Market Share</h3>
+<p class="chart-subtitle">Top brands by number of models</p>
+</div>
+<div class="chart-body">
+<canvas id="brandPieChart"></canvas>
+</div>
+</div>
+<div class="chart-card chart-animate">
+<div class="chart-header">
+<h3 class="chart-title">⚙️ Processor Families</h3>
+<p class="chart-subtitle">Intel Core i / AMD Ryzen breakdown</p>
+</div>
+<div class="chart-body">
+<canvas id="cpuChart"></canvas>
+</div>
+</div>
+</section>
+
+<section class="top-picks-section" id="topPicksSection" style="display:none;">
+<h2 class="section-heading">🏆 Top 6 Best-Value Picks</h2>
+<div class="picks-grid" id="picksGrid"></div>
+</section>
+
+<section class="empty-state" id="emptyState" style="display:none;">
+<div class="empty-icon">🔍</div>
+<p class="empty-title">No laptops found</p>
+<p class="empty-sub">Try selecting a different brand or category above.</p>
+</section>
+
+<section class="loading-section" id="loadingSection">
+<div class="loader-ring"></div>
+<p class="loader-text">Loading dataset…</p>
+</section>
+
+<footer class="footer">
+<p>Smart Laptop Insights &amp; Analytics Dashboard &copy; 2026 &nbsp;|&nbsp; <span id="totalRecordsFooter">0</span> total records loaded</p>
+</footer>
+
+</div>
+
+<script src="canvas-bg.js"></script>
+<script src="nav.js"></script>
+<script src="analytics.js"></script>
+</body>
+
+</html>

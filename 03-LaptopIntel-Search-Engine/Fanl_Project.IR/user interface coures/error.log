@@ -1,0 +1,961 @@
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_14420\3168752367.py", line 13, in do_search
+    candidates |= inverted_index.get(token, set())
+                  ^^^^^^^^^^^^^^
+NameError: name 'inverted_index' is not defined
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'model'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_16972\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_16972\3168752367.py", line 30, in do_search
+    title = str(row["model"]).encode("ascii", "ignore").decode("ascii")
+                ~~~^^^^^^^^^
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 959, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 1046, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'model'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'model'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_16972\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_16972\3168752367.py", line 30, in do_search
+    title = str(row["model"]).encode("ascii", "ignore").decode("ascii")
+                ~~~^^^^^^^^^
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 959, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 1046, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'model'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'price'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_19048\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_19048\2627354920.py", line 35, in do_search
+    "Price": int(row["price"]),
+                 ~~~^^^^^^^^^
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 959, in __getitem__
+    return self._get_value(key)
+           ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\series.py", line 1046, in _get_value
+    loc = self.index.get_loc(label)
+  File "C:\Users\Elnour Tech\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'price'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '30800.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6196\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,039'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_7856\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15888\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_6864\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '96990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '48999.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_13564\3653986579.py", line 35, in do_search
+    "price": int(row["price"]) if pd.notna(row["price"]) else 0,
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,029'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,029'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '177990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,849'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,029'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'EGP\xa01,029'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '199990.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '111699.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '34788.0'
+
+Traceback (most recent call last):
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\1925489138.py", line 45, in do_GET
+    results = do_search(query)
+  File "C:\Users\Elnour Tech\AppData\Local\Temp\ipykernel_15560\3168752367.py", line 35, in do_search
+    "price": int(row["price"]),
+             ~~~^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '46579.0'
+

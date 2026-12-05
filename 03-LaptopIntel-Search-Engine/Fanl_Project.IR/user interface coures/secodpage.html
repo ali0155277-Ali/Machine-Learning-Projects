@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Laptop — Price Search | Page 2</title>
+    <meta name="description"
+        content="Smart Laptop: AI-powered Smart Laptop Search Engine — Price Search. Powered by TF-IDF & Cosine Similarity Information Retrieval.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="pageTransition" class="page-transition"></div>
+
+    <div class="bg-image-layer"></div>
+    <div class="bg-overlay-layer"></div>
+
+    <canvas id="bgCanvas"></canvas>
+
+    <div id="colorGlow"></div>
+
+    <div class="data-streams-container" id="dataStreams">
+        <div class="stream stream-1"></div>
+        <div class="stream stream-2"></div>
+        <div class="stream stream-3"></div>
+        <div class="stream stream-4"></div>
+        <div class="stream stream-5"></div>
+        <div class="network-node node-1"></div>
+        <div class="network-node node-2"></div>
+        <div class="network-node node-3"></div>
+        <div class="network-node node-4"></div>
+        <div class="network-line line-1"></div>
+        <div class="network-line line-2"></div>
+        <div class="network-line line-3"></div>
+    </div>
+
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link" id="navHome">Home</a></li>
+                <li><a href="secodpage.html" class="nav-link active" id="navPage2">Price Search</a></li>
+                <li><a href="analytics.html" class="nav-link" id="navAnalytics">Analytics</a></li>
+            </ul>
+        </div>
+        <div class="nav-mobile-menu" id="navMobileMenu">
+            <a href="index.html" class="nav-mobile-link" id="mobileHome">Home</a>
+            <a href="secodpage.html" class="nav-mobile-link">Price Search</a>
+            <a href="analytics.html" class="nav-mobile-link">Analytics</a>
+            <button class="nav-cta-btn nav-cta-mobile" id="goBackMobile">← Back to Home</button>
+        </div>
+    </nav>
+
+    <div class="app-wrapper">
+
+        <header class="hero-panel" id="heroPanel">
+            <div class="logo-badge">
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <path d="M8 21h8M12 17v4" />
+                </svg>
+                <span class="logo-text">Smart<span class="logo-accent"> Laptop</span></span>
+            </div>
+
+            <div class="hero-copy">
+                <h1 class="hero-title">Smart Laptop Search Engine</h1>
+                <p class="hero-subtitle">Powered by TF-IDF &amp; Cosine Similarity &mdash; Information Retrieval Project
+                </p>
+            </div>
+
+            <div class="search-wrapper" id="searchWrapper">
+                <div class="search-bar">
+                    <svg class="s-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="e.g.  20000-40000  |  under 30000  |  above 50000"
+                        autocomplete="off">
+                    <button id="micBtn" class="mic-btn" aria-label="Voice Search" title="Search by Voice">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                    </button>
+                    <button id="searchButton" class="search-btn" aria-label="Search">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                        Search
+                    </button>
+                </div>
+                <div class="search-tags">
+                    <span class="quick-tag" data-q="15000">💲 Around 15,000 EGP</span>
+                    <span class="quick-tag" data-q="25000-35000">📊 25k - 35k EGP</span>
+                    <span class="quick-tag" data-q="under 20000">⬇️ Under 20,000 EGP</span>
+                    <span class="quick-tag" data-q="above 50000">⬆️ Above 50,000 EGP</span>
+                </div>
+        </header>
+
+        <main class="main-content">
+            <div id="resultsGrid" class="results-list"></div>
+        </main>
+
+        <footer class="footer">
+        </footer>
+
+    </div>
+
+    <script src="secodscript.js"></script>
+    <script src="canvas-bg.js"></script>
+    <script>
+        (function () {
+            const navbar = document.getElementById('navbar');
+            const hamburger = document.getElementById('navHamburger');
+            const mobileMenu = document.getElementById('navMobileMenu');
+            const overlay = document.getElementById('pageTransition');
+
+            window.addEventListener('scroll', () => {
+                navbar && navbar.classList.toggle('scrolled', window.scrollY > 20);
+            }, { passive: true });
+
+            if (hamburger && mobileMenu) {
+                hamburger.addEventListener('click', () => {
+                    const open = hamburger.classList.toggle('open');
+                    mobileMenu.classList.toggle('open', open);
+                    hamburger.setAttribute('aria-expanded', open);
+                });
+                mobileMenu.querySelectorAll('.nav-mobile-link').forEach(l =>
+                    l.addEventListener('click', () => {
+                        hamburger.classList.remove('open');
+                        mobileMenu.classList.remove('open');
+                    })
+                );
+            }
+
+            function navigateTo(url) {
+                if (!overlay) { window.location.href = url; return; }
+                overlay.classList.add('fade-out');
+                overlay.addEventListener('transitionend', () => {
+                    window.location.href = url;
+                }, { once: true });
+            }
+
+            ['goBackBtn', 'goBackMobile'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.addEventListener('click', () => navigateTo('index.html'));
+            });
+
+            ['navBrand', 'navHome', 'mobileHome'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.addEventListener('click', e => {
+                    e.preventDefault();
+                    navigateTo('index.html');
+                });
+            });
+
+            if (overlay) {
+                overlay.classList.add('fade-out');
+                requestAnimationFrame(() => requestAnimationFrame(() =>
+                    overlay.classList.remove('fade-out')
+                ));
+            }
+        })();
+    </script>
+</body>
+
+</html>
